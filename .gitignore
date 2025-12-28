@@ -1,0 +1,16 @@
+# Node modules (if ever using npm)
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Backup files
+*.bak
+*.log
+
+# Ignore localStorage backups if you save them locally
+*.json
